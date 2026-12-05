@@ -1,0 +1,52 @@
+export type EntityKind = 'tradition' | 'lineage' | 'practice' | 'institution' | 'teacher' | 'resource';
+export type Entity = {
+  id: string; slug: string; kind: EntityKind; name: string; summary: string; description: string;
+  traditionIds: string[]; relatedIds: string[]; sourceUrl: string; sourceTitle: string;
+  website?: string; address?: string; lat?: number; lng?: number; language?: string;
+  tags: string[]; guidance?: string; evidenceLabel?: string; updatedAt?: string;
+};
+export type EventStatus = 'scheduled' | 'rescheduled' | 'cancelled' | 'postponed';
+export type SpiritualEvent = {
+  id: string; slug: string; title: string; description: string; institutionId: string;
+  traditionIds: string[]; practiceIds: string[]; teacherIds: string[];
+  startAt: string; endAt: string | null; timezone: string; datePrecision: 'datetime' | 'date_only';
+  format: 'in_person' | 'online' | 'hybrid'; venue: string; address: string;
+  lat: number | null; lng: number | null;
+  priceType: 'free' | 'donation' | 'fixed' | 'unknown'; priceAmount: number | null; currency: string | null;
+  beginner: boolean | null; registrationRequired: boolean | null; initiationRequired: boolean | null;
+  participationNotes: string; bookingUrl: string; sourceUrl: string; sourceId: string;
+  status: EventStatus; evidenceBasis: 'dated_official_listing' | 'recurring_schedule' | 'organiser_submission';
+  checkedAt: string; category: string; language: string;
+  publicationStatus?: 'published' | 'needs_review' | 'withdrawn'; bookingStatus?: 'open' | 'full' | 'waitlist' | 'closed' | 'unknown';
+  updatedAt?: string; previousStartAt?: string; seriesId?: string | null; revision?:number;
+};
+export type Source = {
+  id: string; name: string; url: string; kind: 'html' | 'ical' | 'jsonld';
+  status: 'approved' | 'research_only' | 'paused'; accessNotes: string; checkedAt: string;
+  refreshHours: number; staleHours: number; lastAttempt?: string | null; lastError?: string | null;
+  lastSuccess?: string | null; eventCount?: number; adapter?: string;
+};
+export type AppUser = { id: string; name: string; email: string; role: 'user' | 'organiser' | 'admin' };
+export type PlanStep = { id: string; title: string; type: 'event' | 'resource' | 'practice' | 'note'; referenceId?: string; completed: boolean };
+export type LearningPlan = { id: string; title: string; description: string; steps: PlanStep[]; createdAt: string; updatedAt: string };
+export type JournalEntry = { id: string; title: string; body: string; eventId?: string | null; createdAt: string; updatedAt: string };
+export type Notice = { id: string; title: string; body: string; eventId?: string | null; read: boolean; createdAt: string };
+export type Claim = { id: string; userId?: string; institutionId: string; evidence: string; status: 'pending' | 'approved' | 'rejected'; reason?: string; createdAt: string };
+export type Submission = { id: string; userId?: string; event: SpiritualEvent; status: 'pending' | 'approved' | 'rejected'; reason?: string; createdAt: string };
+export type Report = { id: string; userId?: string | null; targetId: string; message: string; status: 'open' | 'resolved'; createdAt: string };
+export type SourceRun = { id: string; sourceId: string; status: string; startedAt: string; finishedAt?: string | null; message: string; changed: number };
+export type AuditEntry = { id: string; action: string; targetId: string; details: string; createdAt: string };
+export type ReviewItem = {id:string;eventId:string|null;sourceId:string|null;kind:string;payload:Record<string,unknown>;status:string;createdAt:string};
+export type UserSettings = { displayName?: string; digestEnabled: boolean; emailNotifications: boolean; timezone: string };
+export type Bootstrap = {
+  aliases?: {id:string;slug:string;kind:EntityKind;targetId:string}[];
+  user: AppUser | null; entities: Entity[]; events: SpiritualEvent[]; sources: Source[];
+  savedEventIds: string[]; savedEntityIds: string[]; followedIds: string[];
+  plans: LearningPlan[]; journal: JournalEntry[]; notifications: Notice[];
+  claims: Claim[]; submissions: Submission[]; memberships: string[]; settings: UserSettings;
+  capabilities: { ai: boolean; email: boolean; maps: boolean; scheduledRefresh: boolean; ownerSetup?: boolean; persistence: string; auth: string; mode: 'real' };
+  meta: { checkedAt: string; sourceCount: number; eventCount: number; lastRefresh: string | null; version: string };
+  admin?: { claims: Claim[]; submissions: Submission[]; reports: Report[]; runs: SourceRun[]; audit: AuditEntry[]; reviewItems?:ReviewItem[] };
+};
+export type SearchResult = { id: string; kind: string; title: string; excerpt: string; sourceUrl: string; href: string };
+export type ResearchResponse = { mode: 'search' | 'ai'; query: string; answer?: string; results: SearchResult[]; citations?: {id:string; title:string; url:string}[]; message?: string };

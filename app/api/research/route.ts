@@ -1,0 +1,2 @@
+import {assertSameOrigin,currentUser,research,jsonError,AppError,ensurePublicSeed} from '@/lib/server';
+export async function POST(request:Request){try{assertSameOrigin(request);await ensurePublicSeed();const text=await request.text();if(text.length>5000)throw new AppError('Please shorten the question.',413);const body=JSON.parse(text);return Response.json(await research(body.query,body.generate===true,await currentUser()),{headers:{'Cache-Control':'private, no-store'}});}catch(e){return jsonError(e);}}

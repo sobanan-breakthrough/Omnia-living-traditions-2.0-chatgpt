@@ -1,0 +1,653 @@
+{
+  "product": "Omnia",
+  "edition": "Codex v2",
+  "specification": "docs/PRODUCT_SPEC.md",
+  "deployment_profile": "ChatGPT Sites / Vinext / Workers / D1 / trusted ChatGPT identity",
+  "audience": "owner-private",
+  "baseline": "First implementation from the supplied specification; no separate deployed v1 is inferred.",
+  "status_meanings": {
+    "implemented": "Code and stated controlled evidence exist; this is not a blanket live-verification claim.",
+    "partial": "Some acceptance behaviour is present; concrete gaps remain.",
+    "provider_blocked": "Core/fallback implementation exists, but external capability requires configuration and live checks.",
+    "needs_live_verification": "Implementation exists; target-runtime, hosted or complete browser evidence is still required."
+  },
+  "verification_record": "docs/VERIFICATION.md",
+  "documentation_snapshot": "5 December 2026; operational results must be updated from observed checks, not inferred from this ledger.",
+  "modules": [
+    {
+      "id": "A",
+      "name": "Discover",
+      "status": "partial",
+      "implementation": [
+        "components/OmniaApp.tsx",
+        "lib/domain.ts",
+        "components/VenueMap.tsx"
+      ],
+      "limitations": [
+        "Grouped known-venue markers are implemented; broader location/custom-range filters remain."
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Atlas",
+      "status": "partial",
+      "implementation": [
+        "lib/seed-content.json",
+        "components/OmniaApp.tsx",
+        "db/schema.ts",
+        "lib/editorial.ts"
+      ],
+      "limitations": [
+        "Related-ID navigation and reviewed canonical merges are implemented; independently evidenced typed historical edges remain."
+      ]
+    },
+    {
+      "id": "C",
+      "name": "People and places",
+      "status": "implemented",
+      "implementation": [
+        "components/OmniaApp.tsx",
+        "lib/server.ts"
+      ],
+      "limitations": [
+        "Small sourced collection; hosted organiser/profile-edit journey needs verification."
+      ]
+    },
+    {
+      "id": "D",
+      "name": "My journey",
+      "status": "needs_live_verification",
+      "implementation": [
+        "components/OmniaApp.tsx",
+        "lib/server.ts"
+      ],
+      "limitations": [
+        "Complete browser journey and lifecycle edge policies still need evidence/work."
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Research",
+      "status": "provider_blocked",
+      "implementation": [
+        "lib/server.ts",
+        "app/api/research/route.ts"
+      ],
+      "limitations": [
+        "Keyword fallback works independently; actual generation requires configured provider and validation."
+      ]
+    },
+    {
+      "id": "F",
+      "name": "Organiser workspace",
+      "status": "needs_live_verification",
+      "implementation": [
+        "lib/server.ts",
+        "components/OmniaApp.tsx"
+      ],
+      "limitations": [
+        "Hosted independent claim/submission flow pending; audience remains owner-private."
+      ]
+    },
+    {
+      "id": "G",
+      "name": "Notifications and calendar",
+      "status": "partial",
+      "implementation": [
+        "lib/server.ts",
+        "lib/email.ts",
+        "lib/domain.ts"
+      ],
+      "limitations": [
+        "In-app notices/digest and timed snapshots exist; mail provider and all-day/retry operations incomplete."
+      ]
+    },
+    {
+      "id": "H",
+      "name": "Administration and operations",
+      "status": "partial",
+      "implementation": [
+        "lib/server.ts",
+        "lib/ingestion.ts",
+        "components/OmniaApp.tsx"
+      ],
+      "limitations": [
+        "New source candidates without mapped institutions need a fuller mapping workflow; hosted disaster recovery is not certified."
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": "A01",
+      "scenario": "Setup, bindings and persistence",
+      "requirement": "Selected profile starts; migrations repeat; real state survives restart/redeploy; genuine managed bindings are verified; no AI/mail key is needed for core modules",
+      "areas": [
+        "runtime",
+        "identity",
+        "persistence"
+      ],
+      "status": "needs_live_verification",
+      "evidence_files": [
+        "db/schema.ts",
+        "drizzle/",
+        "lib/database.ts",
+        "tests/server.test.mjs",
+        "scripts/check-live.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Managed migration, hosted binding and restart/redeploy persistence need observed results."
+      ],
+      "live_verification": "Hosted health reached real DB; native readback confirmed22tables and persisted source updates. A second publication will also check records remain."
+    },
+    {
+      "id": "A02",
+      "scenario": "Explorer journey",
+      "requirement": "Search → profile → event → save → plan → export → private reflection works end to end",
+      "areas": [
+        "discover",
+        "atlas",
+        "journey"
+      ],
+      "status": "needs_live_verification",
+      "evidence_files": [
+        "components/OmniaApp.tsx",
+        "lib/server.ts",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Complete explorer browser journey across identity, save, plan, export and journal has not been recorded by this documentation pass."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A03",
+      "scenario": "Research journey",
+      "requirement": "Relevant public sources and related opportunities resolve; generated claims cite real retrieved evidence when AI is configured",
+      "areas": [
+        "research",
+        "atlas"
+      ],
+      "status": "provider_blocked",
+      "evidence_files": [
+        "lib/server.ts",
+        "app/api/research/route.ts",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Keyword source search is implemented; no live generated-answer call is established without provider configuration.",
+        "Citation-ID validation does not establish semantic support for every generated claim."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A04",
+      "scenario": "Organiser journey",
+      "requirement": "Claim → approval → scoped edit → reviewed publication appears across discovery and profile schedules",
+      "areas": [
+        "organiser",
+        "admin",
+        "discover"
+      ],
+      "status": "needs_live_verification",
+      "evidence_files": [
+        "lib/server.ts",
+        "components/OmniaApp.tsx",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Claims, scoped institution edits and reviewed submissions exist; complete multi-actor hosted journey still needs evidence.",
+        "Do not broaden the owner-private audience just to perform this check."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A05",
+      "scenario": "Cross-view query",
+      "requirement": "Same filters produce consistent list, calendar and map results; map excludes non-geographic entries explicitly",
+      "areas": [
+        "discover"
+      ],
+      "status": "implemented",
+      "evidence_files": [
+        "components/OmniaApp.tsx",
+        "lib/domain.ts",
+        "tests/domain.test.mjs",
+        "components/VenueMap.tsx"
+      ],
+      "remaining_work_or_verification": [
+        "Broader date-range/distance/geolocation filters remain outside the current controls.",
+        "Cross-timezone browser verification remains pending; date precision and timezone semantics have controlled tests."
+      ],
+      "live_verification": "Managed preview: shared Ramana list/week filter, physical-only map list, three grouped venue markers, keyboard popup and marker/list selection observed."
+    },
+    {
+      "id": "A06",
+      "scenario": "Unknown information",
+      "requirement": "Unknown price/access never matches affirmative free/no-initiation/beginner filters; numeric price filters respect currency",
+      "areas": [
+        "discover",
+        "data"
+      ],
+      "status": "partial",
+      "evidence_files": [
+        "components/OmniaApp.tsx",
+        "lib/domain.ts",
+        "lib/ingestion.ts",
+        "tests/domain.test.mjs",
+        "tests/seed.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Unknown fields and currency-aware display are covered; the UI has price-type filtering, not a numeric currency-specific range filter."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A07",
+      "scenario": "Re-import",
+      "requirement": "Importing the same source twice preserves occurrence IDs and count",
+      "areas": [
+        "ingestion",
+        "data"
+      ],
+      "status": "implemented",
+      "evidence_files": [
+        "lib/ingestion.ts",
+        "tests/ingestion.test.mjs",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [],
+      "live_verification": "All three approved sources imported twice through hosted service access; complete sorted published occurrence ID set and count remained identical at40 after each repeat."
+    },
+    {
+      "id": "A08",
+      "scenario": "Reschedule",
+      "requirement": "Same saved occurrence gets the new time across every surface and newly generated calendar exports",
+      "areas": [
+        "data",
+        "journey",
+        "calendar"
+      ],
+      "status": "needs_live_verification",
+      "evidence_files": [
+        "lib/server.ts",
+        "lib/domain.ts",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Server tests cover stable saved references and UID; verify the same revision through deployed views and a fresh export."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A09",
+      "scenario": "Cancellation",
+      "requirement": "Removed from normal upcoming results; old URL and saved item show cancellation; notification is deduplicated; AI does not promote it",
+      "areas": [
+        "notifications",
+        "discover",
+        "research"
+      ],
+      "status": "needs_live_verification",
+      "evidence_files": [
+        "lib/server.ts",
+        "lib/domain.ts",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Atomic cancellation and replay-safe notices have controlled tests; deployed saved view/notification/research readback is pending."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A10",
+      "scenario": "Recurrence/DST",
+      "requirement": "Intended local time survives a daylight-saving change; exceptions and edited occurrences are honoured",
+      "areas": [
+        "ingestion",
+        "calendar"
+      ],
+      "status": "implemented",
+      "evidence_files": [
+        "lib/ingestion.ts",
+        "tests/ingestion.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "RRULE, EXDATE, edited exceptions and London DST have controlled coverage; no current approved live source uses iCalendar."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A11",
+      "scenario": "Time precision",
+      "requirement": "Unknown time stays distinct from all-day; missing end times and online timezone cases display and export honestly",
+      "areas": [
+        "calendar",
+        "data"
+      ],
+      "status": "partial",
+      "evidence_files": [
+        "lib/domain.ts",
+        "lib/ingestion.ts",
+        "tests/domain.test.mjs",
+        "tests/ingestion.test.mjs",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Unknown-time events reject timed export and preserve null end times.",
+        "Explicit all-day iCalendar input is parsed, but the export path currently rejects all date_only events rather than supporting an all-day export."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A12",
+      "scenario": "Source failure",
+      "requirement": "Failure/staleness is visible; successful-check time is not advanced; no invented cancellation",
+      "areas": [
+        "ingestion",
+        "admin"
+      ],
+      "status": "implemented",
+      "evidence_files": [
+        "lib/ingestion.ts",
+        "lib/domain.ts",
+        "tests/ingestion.test.mjs",
+        "tests/domain.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Failure does not infer cancellation; source-fetch success and event checks are separate. Actual hosted failure/recovery observations belong in the verification report."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A13",
+      "scenario": "Evidence conflict/override",
+      "requirement": "Critical conflict stops promotion of disputed details; editorial overrides and organiser cancellations survive re-ingestion",
+      "areas": [
+        "ingestion",
+        "admin"
+      ],
+      "status": "needs_live_verification",
+      "evidence_files": [
+        "lib/ingestion.ts",
+        "lib/server.ts",
+        "tests/ingestion.test.mjs",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Critical conflicts and protected revisions are implemented; exercise actual refresh/review and concurrent mutation through the target environment."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A14",
+      "scenario": "Privacy",
+      "requirement": "User B and anonymous requests cannot access user A's journals/plans/saves via UI, API, search, AI or caches",
+      "areas": [
+        "identity",
+        "journey",
+        "research"
+      ],
+      "status": "needs_live_verification",
+      "evidence_files": [
+        "lib/server.ts",
+        "app/api/bootstrap/route.ts",
+        "app/api/export/route.ts",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Controlled two-user SQL tests cover personal-record isolation. Trusted dispatch, deployed cache behaviour and browser entry require separate verification."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A15",
+      "scenario": "Organisation permissions",
+      "requirement": "Pending claimant cannot manage the institution; approved member cannot manage another institution or self-promote",
+      "areas": [
+        "organiser",
+        "identity"
+      ],
+      "status": "implemented",
+      "evidence_files": [
+        "lib/server.ts",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Pending claims grant no membership; scoped edit and independent claim review have server tests. Broad audience access remains owner-private."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A16",
+      "scenario": "Admin and identity boundary",
+      "requirement": "Missing/tampered identity and unauthorised requests fail server-side; platform identity does not imply admin; no test identity or development bypass in production",
+      "areas": [
+        "identity",
+        "admin"
+      ],
+      "status": "needs_live_verification",
+      "evidence_files": [
+        "app/chatgpt-auth.ts",
+        "lib/server.ts",
+        "app/api/refresh/route.ts",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "App role guards exist. Actual spoofed/missing-identity rejection depends on the trusted Sites dispatch boundary and needs hosted evidence.",
+        "Private bootstrap/service settings must be disabled before an audience change."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A17",
+      "scenario": "Malicious source",
+      "requirement": "Script markup stays inert; prompt injection grants no authority; private-network redirects and unapproved fetches fail",
+      "areas": [
+        "ingestion",
+        "research",
+        "security"
+      ],
+      "status": "partial",
+      "evidence_files": [
+        "lib/ingestion.ts",
+        "lib/server.ts",
+        "tests/ingestion.test.mjs",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Approved origins, bounded fetches, redirects and credential redaction have tests.",
+        "A full adversarial generated-answer/source-injection evaluation and hosted network-boundary proof are not claimed."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A18",
+      "scenario": "AI capability states",
+      "requirement": "Unconfigured, configured, timeout, budget limit and invalid citation cases behave truthfully; mocked tests are not reported as live calls",
+      "areas": [
+        "research"
+      ],
+      "status": "provider_blocked",
+      "evidence_files": [
+        "lib/server.ts",
+        "app/api/research/route.ts",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Unconfigured and mocked configured/error/citation cases exist; real provider call and usage-cost/budget behaviour remain unverified.",
+        "Current request/token/rate bounds are not a monetary budget accounting system."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A19",
+      "scenario": "Email capability states",
+      "requirement": "Preview/queued/failed/accepted states are distinct; no false sent message; opted-out recipients receive no digest job",
+      "areas": [
+        "notifications"
+      ],
+      "status": "provider_blocked",
+      "evidence_files": [
+        "lib/email.ts",
+        "lib/server.ts",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Opt-in/opt-out, idempotent jobs and provider-acceptance states have controlled tests.",
+        "Actual sender/recipient assumptions, delivery receipts and a complete failed-job retry workflow remain to be established before broader email use."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A20",
+      "scenario": "Identity and profile lifecycle",
+      "requirement": "Genuine profile-appropriate entry/session behaviour, save merge and private export/deletion work; public institution records survive; Sites never pretends to reset/delete ChatGPT accounts",
+      "areas": [
+        "identity",
+        "journey",
+        "privacy"
+      ],
+      "status": "partial",
+      "evidence_files": [
+        "lib/server.ts",
+        "components/OmniaApp.tsx",
+        "app/api/account/route.ts",
+        "app/api/export/route.ts",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Private export/deletion and last-admin protection exist; the same ChatGPT identity can create a fresh empty app profile on a subsequent request.",
+        "Last-institution-manager handover, complete contribution retention/export and an administration-transfer UI are not complete."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A21",
+      "scenario": "Evidence withdrawal/merge",
+      "requirement": "Withdrawn material leaves public retrieval; canonical merges preserve references without expanding permissions",
+      "areas": [
+        "atlas",
+        "data",
+        "admin"
+      ],
+      "status": "implemented",
+      "evidence_files": [
+        "db/schema.ts",
+        "lib/server.ts",
+        "lib/editorial.ts",
+        "tests/editorial.test.mjs",
+        "components/OmniaApp.tsx"
+      ],
+      "remaining_work_or_verification": [
+        "Reviewed withdrawal/merge, canonical aliases and permission-preserving reference migration are implemented; eight focused editorial tests passed in the controlled suite.",
+        "Hosted authenticated editorial browser flows remain to be recorded; this status does not imply a general typed relationship graph."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A22",
+      "scenario": "Calendar file",
+      "requirement": "Stable UID, escaping, date/time semantics and status parse correctly; no false automatic-update claim",
+      "areas": [
+        "calendar"
+      ],
+      "status": "implemented",
+      "evidence_files": [
+        "lib/domain.ts",
+        "app/api/calendar/[id]/route.ts",
+        "tests/domain.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Stable UIDs, UTC instants, cancellation status, escaping and UTF-8 folding have tests. Exports are snapshots; the separate all-day limitation is tracked under A11."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A23",
+      "scenario": "Scheduling and concurrency",
+      "requirement": "Sites invocation or standalone worker evidence is real; missing schedule is shown unconfigured; source leases prevent overlap; retries do not duplicate events or notifications",
+      "areas": [
+        "operations",
+        "ingestion",
+        "notifications"
+      ],
+      "status": "needs_live_verification",
+      "evidence_files": [
+        "lib/ingestion.ts",
+        "lib/server.ts",
+        "app/api/refresh/route.ts",
+        "scripts/check-live.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "The saved daily schedule has not reached its first timed invocation yet.",
+        "Hosted simultaneous refresh race behaviour remains covered by leases/code review rather than a destructive production test."
+      ],
+      "live_verification": "Hosted protected service writer completed all three approved sources and persisted results; enabled daily Europe/London schedule created and linked. First timed invocation is due 6 December 2026 at 08:00."
+    },
+    {
+      "id": "A24",
+      "scenario": "Responsive/accessibility",
+      "requirement": "Connected journey works by keyboard and at mobile/desktop sizes; denied geolocation leaves useful discovery",
+      "areas": [
+        "interface",
+        "discover",
+        "journey"
+      ],
+      "status": "needs_live_verification",
+      "evidence_files": [
+        "components/OmniaApp.tsx",
+        "app/globals.css"
+      ],
+      "remaining_work_or_verification": [
+        "Responsive layouts, labelled controls and list alternatives exist; browser/keyboard/mobile verification is pending.",
+        "The current map does not request geolocation, so no geolocation permission flow is claimed."
+      ],
+      "live_verification": "Managed desktop browser: actual map rendered and marker popup worked by keyboard; mobile viewport and full accessibility audit remain unverified."
+    },
+    {
+      "id": "A25",
+      "scenario": "Data-mode separation",
+      "requirement": "Synthetic fixtures and test accounts cannot appear in real-mode public discovery",
+      "areas": [
+        "data",
+        "security"
+      ],
+      "status": "implemented",
+      "evidence_files": [
+        "lib/seed-content.json",
+        "lib/server.ts",
+        "tests/seed.test.mjs",
+        "tests/server.test.mjs"
+      ],
+      "remaining_work_or_verification": [
+        "Production seed contains sourced observations; synthetic identities/fixtures are confined to isolated test harnesses. Deployment readback remains a separate gate."
+      ],
+      "live_verification": "pending; consult docs/VERIFICATION.md for subsequent observed results"
+    },
+    {
+      "id": "A26",
+      "scenario": "Target build and recovery",
+      "requirement": "Actual deployment-target build succeeds; runtime health works; supported backup/export restores to an isolated database; deployed URL is checked if publishing occurred",
+      "areas": [
+        "runtime",
+        "operations"
+      ],
+      "status": "partial",
+      "evidence_files": [
+        "scripts/run-framework.mjs",
+        "app/api/health/route.ts",
+        "scripts/check-live.mjs",
+        "scripts/verify-recovery.mjs",
+        "docs/OPERATIONS.md",
+        "drizzle/"
+      ],
+      "remaining_work_or_verification": [
+        "Actual deployment-target build passed; record published URL/runtime checks separately in docs/VERIFICATION.md.",
+        "Local read-only Miniflare SQLite snapshot/export/isolated restore passed on 5 December 2026: all 22 application table counts and row digests matched, including 27 entities, 16 events and six sources; integrity and foreign-key checks passed.",
+        "Personal tables were empty in the tested snapshot; recovery of populated personal data was not demonstrated.",
+        "Hosted D1 backup configuration, retention and isolated managed recovery remain unverified."
+      ],
+      "live_verification": "Local recovery verified; hosted runtime/deployment/recovery statuses belong in docs/VERIFICATION.md."
+    }
+  ]
+}

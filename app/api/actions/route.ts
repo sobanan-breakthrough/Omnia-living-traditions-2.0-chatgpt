@@ -1,0 +1,2 @@
+import {assertSameOrigin,requireUser,handleAction,jsonError,AppError,ensurePublicSeed} from '@/lib/server';
+export async function POST(request:Request){try{assertSameOrigin(request);await ensurePublicSeed();const user=await requireUser();const text=await request.text();if(text.length>90000)throw new AppError('Request too large.',413);return Response.json(await handleAction(JSON.parse(text),user),{headers:{'Cache-Control':'no-store'}});}catch(e){return jsonError(e);}}

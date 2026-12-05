@@ -1,0 +1,1324 @@
+{
+  "entities": [
+    {
+      "id": "buddhism",
+      "slug": "buddhism",
+      "kind": "tradition",
+      "name": "Buddhism",
+      "summary": "Learning through meditation, ethics and community.",
+      "description": "This introductory route follows the London Buddhist Centre’s presentation of Buddhist study and practice. Different Buddhist schools use distinct methods and interpretations; explore the linked communities in their own terms.",
+      "traditionIds": [],
+      "relatedIds": [
+        "triratna",
+        "tibetan-mahayana",
+        "buddhist-meditation",
+        "london-buddhist-centre"
+      ],
+      "sourceUrl": "https://www.londonbuddhistcentre.com/explore/buddhism",
+      "sourceTitle": "Buddhism at the London Buddhist Centre",
+      "tags": [
+        "Meditation",
+        "Study",
+        "Community"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z"
+    },
+    {
+      "id": "vedanta",
+      "slug": "vedanta",
+      "kind": "tradition",
+      "name": "Vedanta",
+      "summary": "An Indian philosophical tradition concerned with self and ultimate reality.",
+      "description": "The Ramakrishna Order presents Vedanta through spiritual enquiry, devotion, meditation and service. Its account of religious harmony is a teaching of this community, not a conclusion that all traditions share.",
+      "traditionIds": [],
+      "relatedIds": [
+        "ramakrishna-order",
+        "ramakrishna-vedanta-centre",
+        "selfless-service"
+      ],
+      "sourceUrl": "https://vedantauk.org/ramakrishna-order",
+      "sourceTitle": "Ramakrishna Order: philosophy and practice",
+      "tags": [
+        "Enquiry",
+        "Devotion",
+        "Service"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z"
+    },
+    {
+      "id": "quakerism",
+      "slug": "quakerism",
+      "kind": "tradition",
+      "name": "Quakerism",
+      "summary": "A faith community shaped by worship, simplicity, truth, equality and peace.",
+      "description": "Quakers in Britain describe a Christian-rooted faith that also draws insight from other traditions. Silent worship and practical work for peace and justice are central to this account.",
+      "traditionIds": [],
+      "relatedIds": [
+        "silent-worship",
+        "westminster-quakers",
+        "quaker-introduction"
+      ],
+      "sourceUrl": "https://www.quaker.org.uk/faith/introducing-quakers",
+      "sourceTitle": "Quakers in Britain: Introducing Quakers",
+      "tags": [
+        "Silence",
+        "Peace",
+        "Community"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z"
+    },
+    {
+      "id": "sufism",
+      "slug": "sufism",
+      "kind": "tradition",
+      "name": "Sufism",
+      "summary": "Explore Sufi teaching through the communities represented here.",
+      "description": "This collection currently introduces Inayatiyya’s approach to Sufi learning, meditation and everyday relationships. Its inclusive interpretation should not be treated as a description of every Sufi order.",
+      "traditionIds": [],
+      "relatedIds": [
+        "inayatiyya",
+        "inayatiyya-uk",
+        "contemplative-friendship"
+      ],
+      "sourceUrl": "https://inayatiyya.org.uk/history-tradition/our-roots/",
+      "sourceTitle": "Inayatiyya UK: Our Roots",
+      "tags": [
+        "Contemplation",
+        "Devotion",
+        "Service"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z"
+    },
+    {
+      "id": "ramana-teachings",
+      "slug": "ramana-teachings",
+      "kind": "lineage",
+      "name": "Ramana Maharshi’s teachings",
+      "summary": "A path of self-investigation and self-surrender.",
+      "description": "The linked introductory work explains Ramana Maharshi’s emphasis on examining the experience of self. This profile identifies a teaching tradition and its public resources; it does not certify a formal succession or a teacher’s spiritual attainment.",
+      "traditionIds": [
+        "vedanta"
+      ],
+      "relatedIds": [
+        "self-enquiry",
+        "ramana-foundation-uk",
+        "happiness-and-art-of-being"
+      ],
+      "sourceUrl": "https://www.sriramanateachings.org/happiness_art_being.html",
+      "sourceTitle": "Sri Ramana Teachings: Happiness and the Art of Being",
+      "tags": [
+        "Non-duality",
+        "Self-enquiry"
+      ],
+      "evidenceLabel": "Attributed teaching tradition",
+      "updatedAt": "2026-12-05T09:06:28Z"
+    },
+    {
+      "id": "triratna",
+      "slug": "triratna",
+      "kind": "lineage",
+      "name": "Triratna Buddhist Community",
+      "summary": "A contemporary Buddhist community with a London presence.",
+      "description": "The London Buddhist Centre identifies itself as part of Triratna, founded by Sangharakshita. Its public introduction connects meditation, study, friendship and progressively deeper involvement.",
+      "traditionIds": [
+        "buddhism"
+      ],
+      "relatedIds": [
+        "london-buddhist-centre",
+        "buddhist-meditation"
+      ],
+      "sourceUrl": "https://www.londonbuddhistcentre.com/about-us/live-a-buddhist-life",
+      "sourceTitle": "London Buddhist Centre: Live a Buddhist Life",
+      "tags": [
+        "Buddhism",
+        "Community"
+      ],
+      "evidenceLabel": "Institution-stated affiliation",
+      "updatedAt": "2026-12-05T09:06:28Z"
+    },
+    {
+      "id": "inayatiyya",
+      "slug": "inayatiyya",
+      "kind": "lineage",
+      "name": "Inayatiyya",
+      "summary": "The Sufi teaching tradition associated with Hazrat Inayat Khan.",
+      "description": "Inayatiyya UK traces its approach to Hazrat Inayat Khan, who brought his teaching to the West in 1910. Its own history emphasises spiritual guidance and participation across religious backgrounds.",
+      "traditionIds": [
+        "sufism"
+      ],
+      "relatedIds": [
+        "inayatiyya-uk",
+        "contemplative-friendship",
+        "sacred-dance"
+      ],
+      "sourceUrl": "https://inayatiyya.org.uk/history-tradition/our-roots/",
+      "sourceTitle": "Inayatiyya UK: Our Roots",
+      "tags": [
+        "Sufism",
+        "Inclusive practice"
+      ],
+      "evidenceLabel": "Organisation-stated history",
+      "updatedAt": "2026-12-05T09:06:28Z"
+    },
+    {
+      "id": "ramakrishna-order",
+      "slug": "ramakrishna-order",
+      "kind": "lineage",
+      "name": "Ramakrishna Order",
+      "summary": "Spiritual practice and service inspired by Ramakrishna and Vivekananda.",
+      "description": "The Order’s own account combines contemplation, knowledge, devotion and service. Its British monastery welcomes learning across faiths without requiring conversion.",
+      "traditionIds": [
+        "vedanta"
+      ],
+      "relatedIds": [
+        "ramakrishna-vedanta-centre",
+        "selfless-service"
+      ],
+      "sourceUrl": "https://vedantauk.org/ramakrishna-order",
+      "sourceTitle": "Ramakrishna Order: philosophy and practice",
+      "tags": [
+        "Vedanta",
+        "Monastic community",
+        "Service"
+      ],
+      "evidenceLabel": "Organisation-stated history",
+      "updatedAt": "2026-12-05T09:06:28Z"
+    },
+    {
+      "id": "tibetan-mahayana",
+      "slug": "tibetan-mahayana",
+      "kind": "lineage",
+      "name": "Tibetan Mahayana at Jamyang",
+      "summary": "Study and practice in Jamyang’s FPMT community.",
+      "description": "Jamyang describes its teaching as Tibetan Mahayana Buddhism and identifies an affiliation with the Foundation for the Preservation of the Mahayana Tradition. Its courses include progressive study and meditation.",
+      "traditionIds": [
+        "buddhism"
+      ],
+      "relatedIds": [
+        "jamyang-london",
+        "discovering-buddhism"
+      ],
+      "sourceUrl": "https://jamyang.co.uk/about/",
+      "sourceTitle": "About Jamyang Buddhist Centre London",
+      "tags": [
+        "Tibetan Buddhism",
+        "Study"
+      ],
+      "evidenceLabel": "Institution-stated affiliation",
+      "updatedAt": "2026-12-05T09:06:28Z"
+    },
+    {
+      "id": "buddhist-meditation",
+      "slug": "buddhist-meditation",
+      "kind": "practice",
+      "name": "Buddhist meditation",
+      "summary": "Guided learning and shared practice in a Buddhist setting.",
+      "description": "The London Buddhist Centre offers introductory and continuing meditation classes. Its programme connects meditation with Buddhist study and community life. Check the individual event’s experience requirements.",
+      "traditionIds": [
+        "buddhism"
+      ],
+      "relatedIds": [
+        "london-buddhist-centre",
+        "triratna"
+      ],
+      "sourceUrl": "https://www.londonbuddhistcentre.com/explore/meditation",
+      "sourceTitle": "London Buddhist Centre: Meditation",
+      "tags": [
+        "Meditation",
+        "Attention"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "guidance": "Choose a class that explicitly welcomes newcomers."
+    },
+    {
+      "id": "self-enquiry",
+      "slug": "self-enquiry",
+      "kind": "practice",
+      "name": "Self-enquiry · Ātma-vicāra",
+      "summary": "Investigating the experience of self in Ramana Maharshi’s teaching.",
+      "description": "In the linked exposition, self-investigation means turning attention towards awareness of oneself. The linked text explains this within Ramana’s non-dual teaching rather than as a guaranteed therapeutic method.",
+      "traditionIds": [
+        "vedanta"
+      ],
+      "relatedIds": [
+        "ramana-teachings",
+        "ramana-foundation-uk"
+      ],
+      "sourceUrl": "https://www.sriramanateachings.org/happiness_art_being.html",
+      "sourceTitle": "Sri Ramana Teachings: Happiness and the Art of Being",
+      "tags": [
+        "Enquiry",
+        "Non-duality"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "guidance": "Use the introductory text and ask the host about suitable public meetings."
+    },
+    {
+      "id": "silent-worship",
+      "slug": "silent-worship",
+      "kind": "practice",
+      "name": "Quaker meeting for worship",
+      "summary": "Shared worship grounded in silence.",
+      "description": "Quakers in Britain place worship at the centre of community life. Spiritual responsibility is held within the community rather than through an ordained ministry. Westminster offers in-person and online opportunities.",
+      "traditionIds": [
+        "quakerism"
+      ],
+      "relatedIds": [
+        "westminster-quakers",
+        "quaker-introduction"
+      ],
+      "sourceUrl": "https://www.quaker.org.uk/communities/quaker-worship",
+      "sourceTitle": "Quakers in Britain: Quaker worship",
+      "tags": [
+        "Silence",
+        "Community"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "guidance": "Check the meeting’s visitor information and current joining arrangements."
+    },
+    {
+      "id": "sacred-dance",
+      "slug": "sacred-dance",
+      "kind": "practice",
+      "name": "Dances of Universal Peace",
+      "summary": "Sacred phrases and simple shared movement.",
+      "description": "Inayatiyya’s Monday programme combines dances drawing on several religious traditions with a Sufi teaching session. The organiser describes chanting and straightforward steps shared in a group.",
+      "traditionIds": [
+        "sufism"
+      ],
+      "relatedIds": [
+        "inayatiyya",
+        "inayatiyya-uk"
+      ],
+      "sourceUrl": "https://inayatiyya.org.uk/events/in-person-monday-classes-london-sep-nov-2026/",
+      "sourceTitle": "Inayatiyya UK: Monday classes",
+      "tags": [
+        "Movement",
+        "Chanting"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "guidance": "The Monday listing welcomes visitors without advance registration."
+    },
+    {
+      "id": "contemplative-friendship",
+      "slug": "contemplative-friendship",
+      "kind": "practice",
+      "name": "Contemplation through friendship",
+      "summary": "Reflection, relationships and service in the Inayatiyya community.",
+      "description": "The Kinship Activity explores how spiritual learning is expressed in family, friendship, community and service. Its public gatherings offer a setting for reflecting together.",
+      "traditionIds": [
+        "sufism"
+      ],
+      "relatedIds": [
+        "inayatiyya-uk"
+      ],
+      "sourceUrl": "https://inayatiyya.org.uk/activities-of-the-sufi-order/kinship/",
+      "sourceTitle": "Inayatiyya UK: Kinship",
+      "tags": [
+        "Reflection",
+        "Community",
+        "Service"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z"
+    },
+    {
+      "id": "selfless-service",
+      "slug": "selfless-service",
+      "kind": "practice",
+      "name": "Selfless service · Karma yoga",
+      "summary": "Work approached as spiritual discipline.",
+      "description": "The Ramakrishna Order describes service as a spiritual practice that brings attention and devotion into practical work. This is the Order’s religious interpretation of service.",
+      "traditionIds": [
+        "vedanta"
+      ],
+      "relatedIds": [
+        "ramakrishna-order",
+        "ramakrishna-vedanta-centre"
+      ],
+      "sourceUrl": "https://vedantauk.org/ramakrishna-order",
+      "sourceTitle": "Ramakrishna Order: philosophy and practice",
+      "tags": [
+        "Service",
+        "Everyday life"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z"
+    },
+    {
+      "id": "london-buddhist-centre",
+      "slug": "london-buddhist-centre",
+      "kind": "institution",
+      "name": "London Buddhist Centre",
+      "summary": "Meditation and Buddhist learning in Bethnal Green.",
+      "description": "The centre offers meditation, study, community gatherings and retreats. It explicitly welcomes people who are not Buddhist, while requirements vary by event.",
+      "traditionIds": [
+        "buddhism"
+      ],
+      "relatedIds": [
+        "triratna",
+        "buddhist-meditation"
+      ],
+      "sourceUrl": "https://www.londonbuddhistcentre.com/about-us/about-the-lbc",
+      "sourceTitle": "About the London Buddhist Centre",
+      "tags": [
+        "London",
+        "Meditation",
+        "Community"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "website": "https://www.londonbuddhistcentre.com/",
+      "address": "51 Roman Road, London E2 0HU",
+      "lat": 51.52803,
+      "lng": -0.05126,
+      "guidance": "Check the dated listing before travelling. Map position is approximate; use the official address for directions."
+    },
+    {
+      "id": "inayatiyya-uk",
+      "slug": "inayatiyya-uk",
+      "kind": "institution",
+      "name": "Inayatiyya UK · London Sufi Centre",
+      "summary": "Sufi classes, gatherings and online learning.",
+      "description": "Inayatiyya UK publishes online and London gatherings associated with Hazrat Inayat Khan’s teaching. The London programme meets at Beauchamp Lodge near Paddington.",
+      "traditionIds": [
+        "sufism"
+      ],
+      "relatedIds": [
+        "inayatiyya",
+        "sacred-dance",
+        "contemplative-friendship"
+      ],
+      "sourceUrl": "https://inayatiyya.org.uk/events/",
+      "sourceTitle": "Inayatiyya UK: Events",
+      "tags": [
+        "London",
+        "Online",
+        "Sufism"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "website": "https://inayatiyya.org.uk/",
+      "address": "Beauchamp Lodge, 2 Warwick Crescent, London W2 6NE",
+      "lat": 51.5208,
+      "lng": -0.1814,
+      "guidance": "Check each gathering’s registration and donation details. Map position is approximate."
+    },
+    {
+      "id": "westminster-quakers",
+      "slug": "westminster-quakers",
+      "kind": "institution",
+      "name": "Westminster Quaker Meeting",
+      "summary": "Quiet worship in central London and online.",
+      "description": "The national Quaker directory lists Sunday and Wednesday worship, with additional lunchtime meetings on the first and third Tuesday. The meeting house has a hearing loop and wheelchair-accessible facilities.",
+      "traditionIds": [
+        "quakerism"
+      ],
+      "relatedIds": [
+        "silent-worship",
+        "quaker-introduction"
+      ],
+      "sourceUrl": "https://www.quaker.org.uk/meetings/westminster",
+      "sourceTitle": "Quakers in Britain: Westminster Quaker Meeting",
+      "tags": [
+        "London",
+        "Silence",
+        "Online"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "website": "https://westminsterquakers.org.uk/",
+      "address": "52 St Martin’s Lane, London WC2N 4EA",
+      "lat": 51.5108,
+      "lng": -0.1268,
+      "guidance": "Recurring dates need checking with the host. The approximate map point marks the entrance building."
+    },
+    {
+      "id": "ramana-foundation-uk",
+      "slug": "ramana-foundation-uk",
+      "kind": "institution",
+      "name": "Ramana Maharshi Foundation UK",
+      "summary": "Public satsangs and online study around Ramana Maharshi’s teaching.",
+      "description": "The foundation advertises online meditation and satsangs. Joining links are requested from the organiser; it does not operate a residential ashram.",
+      "traditionIds": [
+        "vedanta"
+      ],
+      "relatedIds": [
+        "ramana-teachings",
+        "self-enquiry"
+      ],
+      "sourceUrl": "https://ramana-uk.netlify.app/",
+      "sourceTitle": "Ramana Maharshi Foundation UK: current programme",
+      "tags": [
+        "Online",
+        "Self-enquiry"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "website": "https://ramana-uk.netlify.app/",
+      "guidance": "Use the current foundation website. The older Advaita.org.uk page carries 2020 information."
+    },
+    {
+      "id": "ramakrishna-vedanta-centre",
+      "slug": "ramakrishna-vedanta-centre",
+      "kind": "institution",
+      "name": "Ramakrishna Vedanta Centre",
+      "summary": "A Vedanta monastery in Bourne End, Buckinghamshire.",
+      "description": "The centre identifies itself as affiliated with the Ramakrishna Order. Its public information offers visiting hours and spiritual discussions by prior appointment.",
+      "traditionIds": [
+        "vedanta"
+      ],
+      "relatedIds": [
+        "ramakrishna-order",
+        "selfless-service"
+      ],
+      "sourceUrl": "https://vedantauk.org/",
+      "sourceTitle": "Ramakrishna Vedanta Centre UK",
+      "tags": [
+        "Near London",
+        "Vedanta",
+        "Monastery"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "website": "https://vedantauk.org/",
+      "address": "Blind Lane, Bourne End, Buckinghamshire SL8 5LF",
+      "guidance": "Arrange a discussion directly. Appointment windows are not confirmed bookings or drop-in events."
+    },
+    {
+      "id": "jamyang-london",
+      "slug": "jamyang-london",
+      "kind": "institution",
+      "name": "Jamyang Buddhist Centre London",
+      "summary": "Tibetan Buddhist study and meditation in Lambeth.",
+      "description": "Jamyang provides Tibetan Mahayana teaching and is affiliated with FPMT. This directory includes its educational resources; current visiting arrangements should be checked directly.",
+      "traditionIds": [
+        "buddhism"
+      ],
+      "relatedIds": [
+        "tibetan-mahayana",
+        "discovering-buddhism"
+      ],
+      "sourceUrl": "https://jamyang.co.uk/about/",
+      "sourceTitle": "About Jamyang Buddhist Centre London",
+      "tags": [
+        "London",
+        "Study",
+        "Tibetan Buddhism"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "website": "https://jamyang.co.uk/",
+      "address": "The Old Courthouse, 43 Renfrew Road, London SE11 4NA",
+      "guidance": "December calendar pages contain closure information. No December in-person occurrences have been imported."
+    },
+    {
+      "id": "happiness-and-art-of-being",
+      "slug": "happiness-and-art-of-being",
+      "kind": "resource",
+      "name": "Happiness and the Art of Being",
+      "summary": "An introduction to Ramana Maharshi’s philosophy and practice.",
+      "description": "Read the author’s introduction and follow the official links to the text. This resource is linked rather than reproduced.",
+      "traditionIds": [
+        "vedanta"
+      ],
+      "relatedIds": [
+        "self-enquiry",
+        "ramana-teachings"
+      ],
+      "sourceUrl": "https://www.sriramanateachings.org/happiness_art_being.html",
+      "sourceTitle": "Sri Ramana Teachings: book information",
+      "tags": [
+        "Book",
+        "Online reading"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "website": "https://www.sriramanateachings.org/happiness_art_being.html"
+    },
+    {
+      "id": "quaker-introduction",
+      "slug": "quaker-introduction",
+      "kind": "resource",
+      "name": "Introducing Quakers",
+      "summary": "An introduction published by Quakers in Britain.",
+      "description": "A short official orientation to Quaker faith, values and worship, with links for further exploration.",
+      "traditionIds": [
+        "quakerism"
+      ],
+      "relatedIds": [
+        "silent-worship",
+        "westminster-quakers"
+      ],
+      "sourceUrl": "https://www.quaker.org.uk/faith/introducing-quakers",
+      "sourceTitle": "Quakers in Britain: Introducing Quakers",
+      "tags": [
+        "Introduction",
+        "Reading"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "website": "https://www.quaker.org.uk/faith/introducing-quakers"
+    },
+    {
+      "id": "discovering-buddhism",
+      "slug": "discovering-buddhism",
+      "kind": "resource",
+      "name": "Discovering Buddhism · self-study",
+      "summary": "Jamyang’s structured introduction to Buddhist study and practice.",
+      "description": "The course description presents study, reflection and meditation within the Gelug tradition. Consult the provider for current enrolment, costs and requirements.",
+      "traditionIds": [
+        "buddhism"
+      ],
+      "relatedIds": [
+        "tibetan-mahayana",
+        "jamyang-london"
+      ],
+      "sourceUrl": "https://jamyang.co.uk/courses/discovering-buddhism-self-study/",
+      "sourceTitle": "Jamyang: Discovering Buddhism Self Study",
+      "tags": [
+        "Course",
+        "Online study"
+      ],
+      "evidenceLabel": "Source-backed introduction",
+      "updatedAt": "2026-12-05T09:06:28Z",
+      "website": "https://jamyang.co.uk/courses/discovering-buddhism-self-study/"
+    }
+  ],
+  "events": [
+    {
+      "id": "lbc-lunchtime-2026-12-07",
+      "slug": "lbc-lunchtime-2026-12-07",
+      "title": "Lunchtime meditation",
+      "description": "Shared meditation, including newcomers.",
+      "institutionId": "london-buddhist-centre",
+      "traditionIds": [
+        "buddhism"
+      ],
+      "practiceIds": [
+        "buddhist-meditation"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-07T13:00:00Z",
+      "endAt": "2026-12-07T14:00:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "in_person",
+      "venue": "London Buddhist Centre",
+      "address": "51 Roman Road, London E2 0HU",
+      "lat": 51.52803,
+      "lng": -0.05126,
+      "priceType": "donation",
+      "priceAmount": null,
+      "currency": "GBP",
+      "beginner": true,
+      "registrationRequired": false,
+      "initiationRequired": null,
+      "participationNotes": "Drop in. Suggested donation £10; the organiser also describes entry as free.",
+      "bookingUrl": "https://www.londonbuddhistcentre.com/explore/meditation",
+      "sourceUrl": "https://www.londonbuddhistcentre.com/explore/meditation",
+      "sourceId": "source-lbc",
+      "status": "scheduled",
+      "evidenceBasis": "dated_official_listing",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Meditation",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "lbc-dharma-2026-12-07",
+      "slug": "lbc-dharma-2026-12-07",
+      "title": "Dharma Night · Cosmic Buddhism",
+      "description": "Meditation and a discussion of Buddhist perspectives.",
+      "institutionId": "london-buddhist-centre",
+      "traditionIds": [
+        "buddhism"
+      ],
+      "practiceIds": [
+        "buddhist-meditation"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-07T19:15:00Z",
+      "endAt": "2026-12-07T21:30:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "hybrid",
+      "venue": "London Buddhist Centre",
+      "address": "51 Roman Road, London E2 0HU",
+      "lat": 51.52803,
+      "lng": -0.05126,
+      "priceType": "donation",
+      "priceAmount": null,
+      "currency": "GBP",
+      "beginner": null,
+      "registrationRequired": null,
+      "initiationRequired": null,
+      "participationNotes": "Suggested donation £15. Check official joining instructions.",
+      "bookingUrl": "https://www.londonbuddhistcentre.com/explore/buddhism",
+      "sourceUrl": "https://www.londonbuddhistcentre.com/explore/buddhism",
+      "sourceId": "source-lbc",
+      "status": "scheduled",
+      "evidenceBasis": "dated_official_listing",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Teaching",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "lbc-tuesday-2026-12-08",
+      "slug": "lbc-tuesday-2026-12-08",
+      "title": "Tuesday meditation class",
+      "description": "Introductory and continuing meditation.",
+      "institutionId": "london-buddhist-centre",
+      "traditionIds": [
+        "buddhism"
+      ],
+      "practiceIds": [
+        "buddhist-meditation"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-08T19:15:00Z",
+      "endAt": "2026-12-08T21:30:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "in_person",
+      "venue": "London Buddhist Centre",
+      "address": "51 Roman Road, London E2 0HU",
+      "lat": 51.52803,
+      "lng": -0.05126,
+      "priceType": "donation",
+      "priceAmount": null,
+      "currency": "GBP",
+      "beginner": true,
+      "registrationRequired": false,
+      "initiationRequired": null,
+      "participationNotes": "Drop in. Suggested donation £15; free entry is also stated.",
+      "bookingUrl": "https://www.londonbuddhistcentre.com/explore/meditation",
+      "sourceUrl": "https://www.londonbuddhistcentre.com/explore/meditation",
+      "sourceId": "source-lbc",
+      "status": "scheduled",
+      "evidenceBasis": "dated_official_listing",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Meditation",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "lbc-daytime-2026-12-09",
+      "slug": "lbc-daytime-2026-12-09",
+      "title": "Daytime Buddhism and meditation",
+      "description": "Teaching and discussion around Buddhist foundations.",
+      "institutionId": "london-buddhist-centre",
+      "traditionIds": [
+        "buddhism"
+      ],
+      "practiceIds": [
+        "buddhist-meditation"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-09T10:35:00Z",
+      "endAt": "2026-12-09T12:30:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "hybrid",
+      "venue": "London Buddhist Centre",
+      "address": "51 Roman Road, London E2 0HU",
+      "lat": 51.52803,
+      "lng": -0.05126,
+      "priceType": "donation",
+      "priceAmount": null,
+      "currency": "GBP",
+      "beginner": null,
+      "registrationRequired": null,
+      "initiationRequired": null,
+      "participationNotes": "Dated listing starts 10:35; general timetable says 10:30. Confirm before attending. Suggested donation £10.",
+      "bookingUrl": "https://www.londonbuddhistcentre.com/explore/buddhism",
+      "sourceUrl": "https://www.londonbuddhistcentre.com/explore/buddhism",
+      "sourceId": "source-lbc",
+      "status": "scheduled",
+      "evidenceBasis": "dated_official_listing",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Study",
+      "language": "Not stated",
+      "publicationStatus": "needs_review",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "inayatiyya-monthly-2026-12-06",
+      "slug": "inayatiyya-monthly-2026-12-06",
+      "title": "Spirituality in everyday life",
+      "description": "Monthly online group exploring Inayat Khan’s teaching.",
+      "institutionId": "inayatiyya-uk",
+      "traditionIds": [
+        "sufism"
+      ],
+      "practiceIds": [
+        "contemplative-friendship"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-06T10:00:00Z",
+      "endAt": "2026-12-06T11:30:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "online",
+      "venue": "Online · joining details from organiser",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "priceType": "unknown",
+      "priceAmount": null,
+      "currency": null,
+      "beginner": null,
+      "registrationRequired": null,
+      "initiationRequired": null,
+      "participationNotes": "Contact the organiser for joining details and eligibility.",
+      "bookingUrl": "https://inayatiyya.org.uk/events/",
+      "sourceUrl": "https://inayatiyya.org.uk/events/",
+      "sourceId": "source-inayatiyya",
+      "status": "scheduled",
+      "evidenceBasis": "dated_official_listing",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Study",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "inayatiyya-london-2026-12-07",
+      "slug": "inayatiyya-london-2026-12-07",
+      "title": "Sufi dance and Message class",
+      "description": "Shared movement followed by Sufi teaching.",
+      "institutionId": "inayatiyya-uk",
+      "traditionIds": [
+        "sufism"
+      ],
+      "practiceIds": [
+        "sacred-dance"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-07T18:15:00Z",
+      "endAt": "2026-12-07T20:00:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "in_person",
+      "venue": "Inayatiyya UK · London Sufi Centre",
+      "address": "Beauchamp Lodge, 2 Warwick Crescent, London W2 6NE",
+      "lat": 51.5208,
+      "lng": -0.1814,
+      "priceType": "donation",
+      "priceAmount": null,
+      "currency": "GBP",
+      "beginner": true,
+      "registrationRequired": false,
+      "initiationRequired": null,
+      "participationNotes": "Universel room, fifth floor. Suggested donation £10–£15. Access arrangements not stated.",
+      "bookingUrl": "https://inayatiyya.org.uk/events/in-person-monday-classes-london-sep-nov-2026/",
+      "sourceUrl": "https://inayatiyya.org.uk/events/in-person-monday-classes-london-sep-nov-2026/",
+      "sourceId": "source-inayatiyya",
+      "status": "scheduled",
+      "evidenceBasis": "dated_official_listing",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Ritual and teaching",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "inayatiyya-online-2026-12-07",
+      "slug": "inayatiyya-online-2026-12-07",
+      "title": "Online Sufi Message class",
+      "description": "Teaching on Sufism and contemporary life.",
+      "institutionId": "inayatiyya-uk",
+      "traditionIds": [
+        "sufism"
+      ],
+      "practiceIds": [],
+      "teacherIds": [],
+      "startAt": "2026-12-07T19:00:00Z",
+      "endAt": "2026-12-07T20:15:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "online",
+      "venue": "Online · joining details from organiser",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "priceType": "donation",
+      "priceAmount": null,
+      "currency": "GBP",
+      "beginner": null,
+      "registrationRequired": true,
+      "initiationRequired": null,
+      "participationNotes": "Register ahead. £12 suggested, £8 concession; contact the office for access without donating.",
+      "bookingUrl": "https://inayatiyya.org.uk/events/monday-online-sufi-classes-sep-dec-2026/",
+      "sourceUrl": "https://inayatiyya.org.uk/events/monday-online-sufi-classes-sep-dec-2026/",
+      "sourceId": "source-inayatiyya",
+      "status": "scheduled",
+      "evidenceBasis": "dated_official_listing",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Teaching",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "inayatiyya-friendship-2026-12-08",
+      "slug": "inayatiyya-friendship-2026-12-08",
+      "title": "The Path of Friendship",
+      "description": "Contemplation, writing and discussion about relationships.",
+      "institutionId": "inayatiyya-uk",
+      "traditionIds": [
+        "sufism"
+      ],
+      "practiceIds": [
+        "contemplative-friendship"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-08T19:00:00Z",
+      "endAt": "2026-12-08T20:30:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "online",
+      "venue": "Online · joining details from organiser",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "priceType": "unknown",
+      "priceAmount": null,
+      "currency": null,
+      "beginner": true,
+      "registrationRequired": true,
+      "initiationRequired": null,
+      "participationNotes": "Newcomers welcome. Request registration through the organiser’s page.",
+      "bookingUrl": "https://inayatiyya.org.uk/events/the-path-of-friendship-kinship-gathering-via-zoom/",
+      "sourceUrl": "https://inayatiyya.org.uk/events/the-path-of-friendship-kinship-gathering-via-zoom/",
+      "sourceId": "source-inayatiyya",
+      "status": "scheduled",
+      "evidenceBasis": "dated_official_listing",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Community",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "inayatiyya-london-2026-12-14",
+      "slug": "inayatiyya-london-2026-12-14",
+      "title": "Sufi dance and Message class",
+      "description": "Shared movement and spiritual learning.",
+      "institutionId": "inayatiyya-uk",
+      "traditionIds": [
+        "sufism"
+      ],
+      "practiceIds": [
+        "sacred-dance"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-14T18:15:00Z",
+      "endAt": "2026-12-14T20:00:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "in_person",
+      "venue": "Inayatiyya UK · London Sufi Centre",
+      "address": "Beauchamp Lodge, 2 Warwick Crescent, London W2 6NE",
+      "lat": 51.5208,
+      "lng": -0.1814,
+      "priceType": "donation",
+      "priceAmount": null,
+      "currency": "GBP",
+      "beginner": true,
+      "registrationRequired": false,
+      "initiationRequired": null,
+      "participationNotes": "Universel room, fifth floor. Suggested donation £10–£15. Confirm the programme with the organiser.",
+      "bookingUrl": "https://inayatiyya.org.uk/events/in-person-monday-classes-london-sep-nov-2026/",
+      "sourceUrl": "https://inayatiyya.org.uk/events/in-person-monday-classes-london-sep-nov-2026/",
+      "sourceId": "source-inayatiyya",
+      "status": "scheduled",
+      "evidenceBasis": "dated_official_listing",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Ritual and teaching",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "inayatiyya-vigil-2026-12-16",
+      "slug": "inayatiyya-vigil-2026-12-16",
+      "title": "Vigil for Reconciliation",
+      "description": "An online prayer gathering welcoming any faith or none.",
+      "institutionId": "inayatiyya-uk",
+      "traditionIds": [
+        "sufism"
+      ],
+      "practiceIds": [],
+      "teacherIds": [],
+      "startAt": "2026-12-16T19:00:00Z",
+      "endAt": "2026-12-16T19:45:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "online",
+      "venue": "Online · joining details from organiser",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "priceType": "unknown",
+      "priceAmount": null,
+      "currency": null,
+      "beginner": true,
+      "registrationRequired": false,
+      "initiationRequired": null,
+      "participationNotes": "Arrive five minutes early. Follow the official page for joining information.",
+      "bookingUrl": "https://inayatiyya.org.uk/events/vigil-for-healing-our-relationship-with-nature-by-inayatiyya-healing-uk-via-zoom-196-364/",
+      "sourceUrl": "https://inayatiyya.org.uk/events/vigil-for-healing-our-relationship-with-nature-by-inayatiyya-healing-uk-via-zoom-196-364/",
+      "sourceId": "source-inayatiyya",
+      "status": "scheduled",
+      "evidenceBasis": "dated_official_listing",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Prayer",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "inayatiyya-gatha-2026-12-20",
+      "slug": "inayatiyya-gatha-2026-12-20",
+      "title": "Monthly Gatha study group",
+      "description": "A chapter of Inayat Khan’s work with group discussion.",
+      "institutionId": "inayatiyya-uk",
+      "traditionIds": [
+        "sufism"
+      ],
+      "practiceIds": [],
+      "teacherIds": [],
+      "startAt": "2026-12-20T10:00:00Z",
+      "endAt": "2026-12-20T11:30:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "online",
+      "venue": "Online · joining details from organiser",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "priceType": "unknown",
+      "priceAmount": null,
+      "currency": null,
+      "beginner": null,
+      "registrationRequired": null,
+      "initiationRequired": null,
+      "participationNotes": "Contact the organiser for the link and participation requirements.",
+      "bookingUrl": "https://inayatiyya.org.uk/events/",
+      "sourceUrl": "https://inayatiyya.org.uk/events/",
+      "sourceId": "source-inayatiyya",
+      "status": "scheduled",
+      "evidenceBasis": "dated_official_listing",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Study",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "westminster-sunday-2026-12-06",
+      "slug": "westminster-sunday-2026-12-06",
+      "title": "Sunday Quaker worship",
+      "description": "Silent worship, in person or online.",
+      "institutionId": "westminster-quakers",
+      "traditionIds": [
+        "quakerism"
+      ],
+      "practiceIds": [
+        "silent-worship"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-06T11:00:00Z",
+      "endAt": "2026-12-06T12:00:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "hybrid",
+      "venue": "Westminster Quaker Meeting",
+      "address": "52 St Martin’s Lane, London WC2N 4EA",
+      "lat": 51.5108,
+      "lng": -0.1268,
+      "priceType": "unknown",
+      "priceAmount": null,
+      "currency": null,
+      "beginner": true,
+      "registrationRequired": null,
+      "initiationRequired": null,
+      "participationNotes": "Separate online and in-person meetings this Sunday. Check the host’s current arrangements.",
+      "bookingUrl": "https://www.quaker.org.uk/meetings/westminster",
+      "sourceUrl": "https://www.quaker.org.uk/meetings/westminster",
+      "sourceId": "source-quakers",
+      "status": "scheduled",
+      "evidenceBasis": "recurring_schedule",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Worship",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "westminster-wednesday-2026-12-09",
+      "slug": "westminster-wednesday-2026-12-09",
+      "title": "Wednesday Quaker worship",
+      "description": "A shared evening meeting for worship.",
+      "institutionId": "westminster-quakers",
+      "traditionIds": [
+        "quakerism"
+      ],
+      "practiceIds": [
+        "silent-worship"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-09T18:15:00Z",
+      "endAt": "2026-12-09T19:00:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "hybrid",
+      "venue": "Westminster Quaker Meeting",
+      "address": "52 St Martin’s Lane, London WC2N 4EA",
+      "lat": 51.5108,
+      "lng": -0.1268,
+      "priceType": "unknown",
+      "priceAmount": null,
+      "currency": null,
+      "beginner": true,
+      "registrationRequired": null,
+      "initiationRequired": null,
+      "participationNotes": "Online participants join the room meeting. Check official joining information.",
+      "bookingUrl": "https://www.quaker.org.uk/meetings/westminster",
+      "sourceUrl": "https://www.quaker.org.uk/meetings/westminster",
+      "sourceId": "source-quakers",
+      "status": "scheduled",
+      "evidenceBasis": "recurring_schedule",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Worship",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "westminster-sunday-2026-12-13",
+      "slug": "westminster-sunday-2026-12-13",
+      "title": "Sunday Quaker worship",
+      "description": "Sunday meeting for worship.",
+      "institutionId": "westminster-quakers",
+      "traditionIds": [
+        "quakerism"
+      ],
+      "practiceIds": [
+        "silent-worship"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-13T11:00:00Z",
+      "endAt": "2026-12-13T12:00:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "hybrid",
+      "venue": "Westminster Quaker Meeting",
+      "address": "52 St Martin’s Lane, London WC2N 4EA",
+      "lat": 51.5108,
+      "lng": -0.1268,
+      "priceType": "unknown",
+      "priceAmount": null,
+      "currency": null,
+      "beginner": true,
+      "registrationRequired": null,
+      "initiationRequired": null,
+      "participationNotes": "The second-Sunday meeting joins online and in-person participants.",
+      "bookingUrl": "https://www.quaker.org.uk/meetings/westminster",
+      "sourceUrl": "https://www.quaker.org.uk/meetings/westminster",
+      "sourceId": "source-quakers",
+      "status": "scheduled",
+      "evidenceBasis": "recurring_schedule",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Worship",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "ramana-meditation-2026-12-07",
+      "slug": "ramana-meditation-2026-12-07",
+      "title": "Ramana online meditation group",
+      "description": "The foundation’s regular meditation meeting.",
+      "institutionId": "ramana-foundation-uk",
+      "traditionIds": [
+        "vedanta"
+      ],
+      "practiceIds": [
+        "self-enquiry"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-07T19:00:00Z",
+      "endAt": "2026-12-07T20:30:00Z",
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "online",
+      "venue": "Online · joining details from organiser",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "priceType": "unknown",
+      "priceAmount": null,
+      "currency": null,
+      "beginner": null,
+      "registrationRequired": true,
+      "initiationRequired": null,
+      "participationNotes": "Request a joining link from the organiser. Cost and experience requirements are not stated.",
+      "bookingUrl": "https://ramana-uk.netlify.app/",
+      "sourceUrl": "https://ramana-uk.netlify.app/",
+      "sourceId": "source-ramana",
+      "status": "scheduled",
+      "evidenceBasis": "recurring_schedule",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Meditation",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    },
+    {
+      "id": "ramana-satsang-2026-12-12",
+      "slug": "ramana-satsang-2026-12-12",
+      "title": "Ramana satsang",
+      "description": "Teaching and questions on Guru Vachaka Kovai.",
+      "institutionId": "ramana-foundation-uk",
+      "traditionIds": [
+        "vedanta"
+      ],
+      "practiceIds": [
+        "self-enquiry"
+      ],
+      "teacherIds": [],
+      "startAt": "2026-12-12T14:00:00Z",
+      "endAt": null,
+      "timezone": "Europe/London",
+      "datePrecision": "datetime",
+      "format": "online",
+      "venue": "Online · joining details from organiser",
+      "address": "",
+      "lat": null,
+      "lng": null,
+      "priceType": "unknown",
+      "priceAmount": null,
+      "currency": null,
+      "beginner": true,
+      "registrationRequired": true,
+      "initiationRequired": null,
+      "participationNotes": "Request a joining link. End time and event price are not published.",
+      "bookingUrl": "https://ramana-uk.netlify.app/",
+      "sourceUrl": "https://ramana-uk.netlify.app/",
+      "sourceId": "source-ramana",
+      "status": "scheduled",
+      "evidenceBasis": "recurring_schedule",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "category": "Satsang",
+      "language": "Not stated",
+      "publicationStatus": "published",
+      "bookingStatus": "unknown"
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-lbc",
+      "name": "London Buddhist Centre · public programme",
+      "url": "https://www.londonbuddhistcentre.com/explore/meditation",
+      "kind": "html",
+      "status": "approved",
+      "accessNotes": "Public event metadata manually reviewed. robots.txt returned 200 with a sitemap and no disallow rules on 5 December 2026. Use attributed summaries, limited requests and current official listings; no bulk-content licence is asserted.",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "refreshHours": 24,
+      "staleHours": 168,
+      "lastAttempt": null,
+      "lastSuccess": null,
+      "eventCount": 4,
+      "adapter": "manual_observation"
+    },
+    {
+      "id": "source-inayatiyya",
+      "name": "Inayatiyya UK · public calendar",
+      "url": "https://inayatiyya.org.uk/events/",
+      "kind": "html",
+      "status": "research_only",
+      "accessNotes": "Official calendar and detail pages inspected through web research. Direct robots request returned 403; automated ingestion remains paused pending permitted access. Stored observations are manually sourced, not a functioning live integration.",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "refreshHours": 24,
+      "staleHours": 168,
+      "lastAttempt": null,
+      "lastSuccess": null,
+      "eventCount": 7,
+      "adapter": "manual_observation"
+    },
+    {
+      "id": "source-quakers",
+      "name": "Quakers in Britain · Westminster schedule",
+      "url": "https://www.quaker.org.uk/meetings/westminster",
+      "kind": "html",
+      "status": "approved",
+      "accessNotes": "Official recurring schedule manually reviewed. robots.txt returned 200 with no restrictions listed. Store concise attributed meeting metadata; generated dates remain labelled recurring and require freshness checks.",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "refreshHours": 24,
+      "staleHours": 168,
+      "lastAttempt": null,
+      "lastSuccess": null,
+      "eventCount": 3,
+      "adapter": "manual_observation"
+    },
+    {
+      "id": "source-ramana",
+      "name": "Ramana Maharshi Foundation UK · current programme",
+      "url": "https://ramana-uk.netlify.app/",
+      "kind": "html",
+      "status": "approved",
+      "accessNotes": "Current 2026 programme. Website terms explicitly permit reuse of textual content unless stated otherwise; audio, video and printed material require permission. robots.txt returned 404. Do not use the obsolete 2020 Advaita.org.uk copy.",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "refreshHours": 24,
+      "staleHours": 168,
+      "lastAttempt": null,
+      "lastSuccess": null,
+      "eventCount": 2,
+      "adapter": "manual_observation"
+    },
+    {
+      "id": "source-vedanta",
+      "name": "Ramakrishna Vedanta Centre · reference",
+      "url": "https://vedantauk.org/",
+      "kind": "html",
+      "status": "research_only",
+      "accessNotes": "Official institutional information only. Appointment windows are not event bookings. No upcoming events inferred; automated access and permissions still need review.",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "refreshHours": 24,
+      "staleHours": 168,
+      "lastAttempt": null,
+      "lastSuccess": null,
+      "eventCount": 0,
+      "adapter": "manual_observation"
+    },
+    {
+      "id": "source-jamyang",
+      "name": "Jamyang London · reference and closure check",
+      "url": "https://jamyang.co.uk/about/",
+      "kind": "html",
+      "status": "research_only",
+      "accessNotes": "Institution and course references only. December recurring calendar extracts conflict with a centre closure listing through 3 January 2027; December in-person events excluded. Review current canonical details before importing.",
+      "checkedAt": "2026-12-05T09:06:28Z",
+      "refreshHours": 24,
+      "staleHours": 168,
+      "lastAttempt": null,
+      "lastSuccess": null,
+      "eventCount": 0,
+      "adapter": "manual_observation"
+    }
+  ]
+}
