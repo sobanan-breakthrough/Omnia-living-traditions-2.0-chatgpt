@@ -10,6 +10,14 @@ This README describes the implementation. The acceptance ledger in `tasks/featur
 
 This source snapshot uses the ChatGPT Sites runtime. GitHub provides the source repository. The existing hosted Site is private. See [Codex launch and setup](CODEX_START.md) for local checks and separate Site setup.
 
+## Public demo
+
+[Open the Omnia demo](https://sobanan-breakthrough.github.io/Omnia-living-traditions-2.0-chatgpt/).
+The demo uses the dated public catalogue snapshot. You can browse, search and filter gatherings, switch to calendar and map views, open the atlas and save bookmarks in this browser. It does not perform automatic refreshes or offer accounts.
+
+Run `npm ci` and `npm run build:demo` to build the static files in `dist/omnia-demo`.
+GitHub Pages publishes a copy of that output from the `gh-pages` branch. Review the snapshot before publishing a new build.
+
 ## Product areas
 
 | Area | Current behaviour |
